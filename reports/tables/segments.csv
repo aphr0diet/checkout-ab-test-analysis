@@ -1,0 +1,13 @@
+platform,user_type,variant,users,converters,conversion
+android,new,control,9381,1941,0.2069
+android,new,treatment,9384,2080,0.2217
+android,returning,control,24062,8049,0.3345
+android,returning,treatment,24209,8465,0.3497
+ios,new,control,5719,1214,0.2123
+ios,new,treatment,5891,1361,0.231
+ios,returning,control,14751,4893,0.3317
+ios,returning,treatment,14830,5011,0.3379
+web,new,control,1687,360,0.2134
+web,new,treatment,1723,343,0.1991
+web,returning,control,4215,1421,0.3371
+web,returning,treatment,4148,1404,0.3385

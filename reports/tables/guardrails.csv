@@ -1,0 +1,3 @@
+variant,avg_checkout_latency_ms,payment_failure_rate,cancellation_rate
+control,901.8,0.0646,0.0372
+treatment,926.9,0.0656,0.0365

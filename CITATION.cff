@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "One-Page Checkout A/B Test: Experiment Analysis"
+abstract: "End-to-end A/B test readout with SQL funnels, SRM checks, z-tests, Bayesian inference, CUPED, delta-method ratio metrics, Holm-corrected segments and group-sequential boundaries."
+authors:
+  - family-names: Agarwal
+    given-names: Dhairya
+    affiliation: "BITS Pilani, Hyderabad Campus"
+date-released: 2026-12-18
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/YOUR_USERNAME/"
+keywords:
+  - A/B testing
+  - experimentation
+  - CUPED
+  - product analytics
+  - SQL
